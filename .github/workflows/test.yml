@@ -1,0 +1,28 @@
+name: Test retriever package
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        include:
+          - python: "3.12"
+            gpt_researcher: "gpt-researcher==0.16.1"
+          - python: "3.13"
+            gpt_researcher: "gpt-researcher>=0.17.0"
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m pip install build twine
+      - run: python -m build
+      - run: python -m twine check --strict dist/*
+      - run: python -m pip install dist/*.whl "${{ matrix.gpt_researcher }}" pytest
+      - run: python -m pip check
+      - run: python -I -m pytest -q tests

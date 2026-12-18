@@ -1,5 +1,9 @@
 # GPT Researcher DeepSeek Retriever
 
+[![PyPI version](https://img.shields.io/pypi/v/gpt-researcher-deepseek?label=PyPI&logo=pypi&logoColor=white)](https://pypi.org/project/gpt-researcher-deepseek/)
+[![CI status](https://img.shields.io/github/actions/workflow/status/SSStray/gpt-researcher-deepseek/test.yml?branch=main&label=CI&logo=githubactions&logoColor=white)](https://github.com/SSStray/gpt-researcher-deepseek/actions/workflows/test.yml)
+[![Python requirement](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fpypi.org%2Fpypi%2Fgpt-researcher-deepseek%2Fjson&query=%24.info.requires_python&label=Python&logo=python&logoColor=white&color=3776AB)](https://github.com/SSStray/gpt-researcher-deepseek/blob/main/pyproject.toml)
+
 A GPT Researcher plugin for the [DeepSeek Web Search API](https://api-docs.deepseek.com/guides/search/).
 It preserves the provider's original page URLs so GPT Researcher can retrieve the pages and cite them in research reports.
 

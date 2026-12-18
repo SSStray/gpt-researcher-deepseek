@@ -6,10 +6,10 @@ It preserves the provider's original page URLs so GPT Researcher can retrieve th
 ## Installation
 
 Use Python 3.12 or newer in the same environment as GPT Researcher 0.16.1 or newer.
-Install version 0.1.0 from its GitHub tag:
+Install the plugin from [PyPI](https://pypi.org/project/gpt-researcher-deepseek/).
 
 ```bash
-python -m pip install "gpt-researcher-deepseek @ git+https://github.com/SSStray/gpt-researcher-deepseek.git@v0.1.0"
+python -m pip install gpt-researcher-deepseek
 ```
 
 To try a local checkout, run `python -m pip install .` from the directory containing `pyproject.toml`.
